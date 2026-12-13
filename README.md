@@ -1,6 +1,6 @@
 ### Hi, I'm Suyog Nimje — Data Engineer
 
-MCA graduate (2023) based in Pune, focused on building reliable data pipelines, automated data quality checks, and analytics-ready data warehouses.
+MCA graduate based in Pune, focused on building reliable data pipelines, automated data quality checks, and analytics-ready data warehouses.
 
 ---
 
@@ -17,7 +17,7 @@ MCA graduate (2023) based in Pune, focused on building reliable data pipelines, 
 
 #### Currently Building
 
-- **India Fresher Tech Job & Skill-Demand Radar** *(In Progress)* — Automated Medallion data pipeline ingesting daily public job APIs into Cloud Storage (Bronze), deduplicating reposts, parsing `0–1 yr` experience ranges, and quarantining bad records (Silver) to serve a Gold Star Schema warehouse, skill-demand dashboard, and daily fresher job alerts.
+- **[Entry-Level Data Engineer Jobs — GCP Pipeline](https://github.com/SuyogNimje/entry-level-de-jobs-gcp-pipeline)** *(In Progress)* — Automated GCP batch pipeline (Python, GCS, BigQuery, Looker Studio) ingesting live job-board APIs into partitioned GCS Bronze snapshots, filtering for 0–2 year Data Engineering roles (Silver), and modelling skill-demand trends for a public dashboard (Gold). *(Bronze ingestion live; Silver layer and `pytest` suite in progress.)*
 
 ---
 
